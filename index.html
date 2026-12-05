@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <!-- Viewport configured for iPhone notch/safe-areas and mobile responsiveness -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <title>For Adel ♡</title>
+
+  <!-- Google Fonts for Soft Elegance & Handwritten Letter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Dancing+Script:wght@600;700&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Ambient Particles (Colorful Floating Hearts & Twinkling Stars) -->
+  <div id="ambient-particles" aria-hidden="true"></div>
+
+  <!-- Romantic Instrumental Background Audio (Reliable, CORS-friendly sources) -->
+  <audio id="bg-music" loop preload="auto" playsinline>
+    <source src="https://upload.wikimedia.org/wikipedia/commons/e/e5/Erik_Satie_-_Gymnop%C3%A9die_No._1.ogg" type="audio/ogg" />
+    <source src="https://upload.wikimedia.org/wikipedia/commons/b/be/Clair_de_lune_%28Claude_Debussy%29_Suite_bergamasque.ogg" type="audio/ogg" />
+  </audio>
+
+  <!-- Main Single-Page App Container -->
+  <main id="app">
+
+    <!-- =========================================================
+         PAGE ONE: WELCOME
+         ========================================================= -->
+    <section id="page-1" class="screen active" aria-label="Welcome Screen">
+      <div class="screen-content center-stack">
+        <div class="sparkle-badge">✦ A Little Gift ✦</div>
+        <h1 class="welcome-title">Welcome, Adel <span class="heart-accent">♡</span></h1>
+        <p class="welcome-subtitle">I have a little surprise for you…</p>
+
+        <!-- Large Touch-Friendly Animated Heart Button -->
+        <button id="btn-to-page-2" class="big-heart-btn" aria-label="Tap the heart to continue">
+          <svg viewBox="0 0 100 90" class="heart-svg">
+            <defs>
+              <linearGradient id="heartGrad1" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#FFE27A" />
+                <stop offset="45%" stop-color="#FFA66B" />
+                <stop offset="100%" stop-color="#F28DB2" />
+              </linearGradient>
+            </defs>
+            <path fill="url(#heartGrad1)" d="M50 85.5C48.2 85.5 46.5 84.8 45.2 83.6C18.5 59.3 4 46.1 4 28.5C4 14.4 15.1 3.5 29 3.5C37.1 3.5 44.8 7.3 50 13.4C55.2 7.3 62.9 3.5 71 3.5C84.9 3.5 96 14.4 96 28.5C96 46.1 81.5 59.3 54.8 83.6C53.5 84.8 51.8 85.5 50 85.5Z"/>
+          </svg>
+          <span class="heart-inner-icon">♡</span>
+        </button>
+
+        <p class="tap-instruction">Tap the heart to continue</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE TWO: A HUG (Kawaii Anime Style Hugging Illustration)
+         ========================================================= -->
+    <section id="page-2" class="screen" aria-label="A Warm Hug">
+      <!-- Top Heart-Shaped Navigation Button -->
+      <header class="top-nav-area">
+        <button id="btn-to-page-3" class="top-heart-btn" aria-label="Continue to the letter">
+          <svg viewBox="0 0 100 90" class="mini-heart-svg">
+            <path fill="#F28DB2" stroke="#FFFFFF" stroke-width="5" d="M50 85.5C48.2 85.5 46.5 84.8 45.2 83.6C18.5 59.3 4 46.1 4 28.5C4 14.4 15.1 3.5 29 3.5C37.1 3.5 44.8 7.3 50 13.4C55.2 7.3 62.9 3.5 71 3.5C84.9 3.5 96 14.4 96 28.5C96 46.1 81.5 59.3 54.8 83.6C53.5 84.8 51.8 85.5 50 85.5Z"/>
+          </svg>
+          <span class="top-btn-label">Next ♡</span>
+        </button>
+      </header>
+
+      <div class="screen-content center-stack">
+        <!-- Custom Kawaii / Soft Anime Vector Illustration of Two Characters Hugging -->
+        <div class="hug-illustration-wrapper">
+          <svg viewBox="0 0 360 340" class="hug-svg" role="img" aria-label="Two cute kawaii characters hugging warmly surrounded by colorful floating hearts">
+            <defs>
+              <radialGradient id="warmGlow" cx="50%" cy="55%" r="50%">
+                <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.98" />
+                <stop offset="62%" stop-color="#FFE27A" stop-opacity="0.45" />
+                <stop offset="100%" stop-color="#FFF5E8" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="leftSweater" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#83C9ED" />
+                <stop offset="100%" stop-color="#64B3DF" />
+              </linearGradient>
+              <linearGradient id="rightSweater" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="#F28DB2" />
+                <stop offset="100%" stop-color="#E4739D" />
+              </linearGradient>
+            </defs>
+
+            <!-- Soft Sunny Aura Behind Characters -->
+            <circle cx="180" cy="185" r="145" fill="url(#warmGlow)" />
+
+            <!-- Colorful Floating Mini Hearts & Sparkles Around the Hug -->
+            <g class="svg-float-heart h1">
+              <path fill="#F28DB2" d="M72 95 c-4-6-12-6-15 0 c-3 6 4 13 15 21 c11-8 18-15 15-21 c-3-6-11-6-15 0z"/>
+            </g>
+            <g class="svg-float-heart h2">
+              <path fill="#83C9ED" d="M288 85 c-4-6-12-6-15 0 c-3 6 4 13 15 21 c11-8 18-15 15-21 c-3-6-11-6-15 0z"/>
+            </g>
+            <g class="svg-float-heart h3">
+              <path fill="#FFA66B" d="M180 42 c-5-7-15-7-19 0 c-4 7 5 16 19 26 c14-10 23-19 19-26 c-4-7-14-7-19 0z"/>
+            </g>
+            <g class="svg-float-heart h4">
+              <path fill="#FFE27A" stroke="#FFA66B" stroke-width="1.5" d="M55 175 c-3-4-9-4-11 0 c-2 4 3 10 11 16 c8-6 13-12 11-16 c-2-4-8-4-11 0z"/>
+            </g>
+            <g class="svg-float-heart h5">
+              <path fill="#F28DB2" d="M305 165 c-3-4-9-4-11 0 c-2 4 3 10 11 16 c8-6 13-12 11-16 c-2-4-8-4-11 0z"/>
+            </g>
+
+            <!-- CHARACTER 1 (Left - Cheerful Sky Blue Sweater) -->
+            <g class="char-left">
+              <!-- Back Hair -->
+              <path d="M84 132 C76 165, 82 205, 98 220 L158 215 L154 130 Z" fill="#5A4656" />
+              <!-- Body / Torso -->
+              <path d="M92 202 C92 178, 165 178, 175 205 L182 288 C182 296, 86 296, 86 288 Z" fill="url(#leftSweater)" stroke="#6D5368" stroke-width="2.5" />
+              <!-- Head -->
+              <ellipse cx="132" cy="144" rx="44" ry="41" fill="#FFEADF" stroke="#6D5368" stroke-width="2.5" />
+              <!-- Front Hair / Bangs -->
+              <path d="M88 138 C88 102, 174 100, 176 140 C168 124, 156 122, 148 134 C140 120, 126 120, 118 134 C108 122, 96 126, 88 138 Z" fill="#6D5368" />
+              <!-- Happy Closed Eye -->
+              <path d="M135 147 Q144 139 153 147" fill="none" stroke="#6D5368" stroke-width="3" stroke-linecap="round" />
+              <!-- Rosy Blush -->
+              <ellipse cx="146" cy="157" rx="8" ry="4.5" fill="#F28DB2" opacity="0.75" />
+              <!-- Gentle Smile -->
+              <path d="M154 162 Q160 167 165 161" fill="none" stroke="#6D5368" stroke-width="2.5" stroke-linecap="round" />
+            </g>
+
+            <!-- CHARACTER 2 (Right - Vibrant Pink Sweater) -->
+            <g class="char-right">
+              <!-- Long Soft Back Hair -->
+              <path d="M196 130 C190 185, 192 245, 210 265 L274 265 C286 235, 284 175, 272 132 Z" fill="#6D5368" />
+              <!-- Body / Torso -->
+              <path d="M182 205 C192 178, 266 178, 266 202 L272 288 C272 296, 176 296, 176 288 Z" fill="url(#rightSweater)" stroke="#6D5368" stroke-width="2.5" />
+              <!-- Head (Tilted affectionately toward Character 1) -->
+              <g transform="rotate(-7 224 146)">
+                <ellipse cx="224" cy="146" rx="43" ry="40" fill="#FFEADF" stroke="#6D5368" stroke-width="2.5" />
+                <!-- Hair Bangs & Side Locks -->
+                <path d="M180 142 C182 102, 266 102, 268 144 C258 126, 245 123, 236 135 C225 121, 212 122, 204 136 C195 125, 186 128, 180 142 Z" fill="#7D5E77" />
+                <!-- Happy Closed Eye -->
+                <path d="M201 148 Q210 140 219 148" fill="none" stroke="#6D5368" stroke-width="3" stroke-linecap="round" />
+                <!-- Rosy Blush -->
+                <ellipse cx="206" cy="158" rx="8" ry="4.5" fill="#F28DB2" opacity="0.8" />
+                <!-- Sweet Smile -->
+                <path d="M191 163 Q197 168 202 162" fill="none" stroke="#6D5368" stroke-width="2.5" stroke-linecap="round" />
+              </g>
+            </g>
+
+            <!-- HUGGING ARMS (Wrapped around each other in front) -->
+            <!-- Left Character's Sky Blue Arm Wrapping Across -->
+            <path d="M112 214 C145 224, 195 224, 224 214 C232 211, 237 222, 228 228 C194 242, 142 242, 108 228 Z" fill="#83C9ED" stroke="#6D5368" stroke-width="2.5" stroke-linecap="round" />
+            <!-- Right Character's Pink Arm Wrapping Over -->
+            <path d="M248 222 C215 236, 165 238, 136 226 C128 223, 124 234, 133 239 C168 253, 218 250, 252 235 Z" fill="#F28DB2" stroke="#6D5368" stroke-width="2.5" stroke-linecap="round" />
+
+            <!-- Soft Ground Shadow -->
+            <ellipse cx="180" cy="296" rx="108" ry="11" fill="#6D5368" opacity="0.14" />
+          </svg>
+        </div>
+
+        <p class="hug-caption">Sending you the warmest hug… ♡</p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE THREE: A LETTER (Handwritten Vintage Romantic Note)
+         ========================================================= -->
+    <section id="page-3" class="screen" aria-label="A Handwritten Letter">
+      <div class="screen-content letter-layout">
+        
+        <!-- Decorative Corner Florals & Colorful Hearts -->
+        <div class="letter-wrapper">
+          <span class="paper-decor decor-top-left" aria-hidden="true">✿ ♡</span>
+          <span class="paper-decor decor-top-right" aria-hidden="true">♡ ✿</span>
+
+          <article class="letter-paper">
+            <div class="letter-header">
+              <span class="letter-date">For Adel</span>
+              <span class="letter-seal">♡</span>
+            </div>
+
+            <!-- Handwritten Letter Text Area -->
+            <div class="letter-body">
+              <p class="handwritten-text">Hey Adel! ♡
+
+First of all, I’m sorry if I don’t always know how to express my feelings or show how much I appreciate you. Sometimes I have so many things in my mind, but I just don’t know how to put them into words.
+
+I know I’m not always good at expressing myself, and maybe I don’t say thank you as often as I should.
+
+But I really want you to know that I notice the little things you do for me. Thank you for caring about me, checking on me, listening to me, and making me feel like someone actually cares.
+
+Honestly, I don’t think you realize how much those little things mean to me.
+
+And please don’t expect me to become a professional romantic person after this letter. I still have my reputation to protect. 😂
+
+I’m really glad to have you in my life.
+
+Take care of yourself, silly. ♡</p>
+            </div>
+
+            <div class="letter-footer-flourish" aria-hidden="true">✦ ♡ ✦</div>
+          </article>
+
+          <span class="paper-decor decor-bottom-left" aria-hidden="true">♡ ❀</span>
+          <span class="paper-decor decor-bottom-right" aria-hidden="true">❀ ♡</span>
+        </div>
+
+        <!-- Bottom Action Button to Page Four -->
+        <button id="btn-to-page-4" class="primary-pill-btn">
+          One Last Surprise ♡
+        </button>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE FOUR: FINAL SURPRISE
+         ========================================================= -->
+    <section id="page-4" class="screen" aria-label="Final Surprise">
+      <div class="screen-content center-stack final-stage">
+        
+        <!-- Glowing Star Ring & Floating Hearts Container -->
+        <div id="final-celebration-layer" aria-hidden="true"></div>
+
+        <div class="final-card">
+          <div class="final-stars">✦ ✧ ✦</div>
+          <h1 class="final-love-title">I LOVE YOU <span class="pulsing-heart">♡</span></h1>
+          <p class="final-subnote">Always &amp; forever, Adel</p>
+        </div>
+
+        <!-- Subtle Replay Option -->
+        <button id="btn-replay" class="subtle-replay-btn" aria-label="Start from the beginning">
+          ↺ Read again
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
